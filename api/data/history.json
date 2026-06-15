@@ -1,0 +1,810 @@
+[
+    {
+        "id": "68cac3e387336",
+        "text": "G",
+        "confidence": 0.96,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:21:23",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3e19a375",
+        "text": "I",
+        "confidence": 0.85,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:21:21",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3e11c063",
+        "text": "I",
+        "confidence": 0.89,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:21:21",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3e09b948",
+        "text": "U",
+        "confidence": 0.95,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:21:20",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3e003ff3",
+        "text": "Hello",
+        "confidence": 0.89,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:21:20",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3df8d54b",
+        "text": "J",
+        "confidence": 0.91,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:21:19",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3de9c94e",
+        "text": "Help",
+        "confidence": 0.83,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:21:18",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3de572e1",
+        "text": "L",
+        "confidence": 0.98,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:21:18",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3dde1d3e",
+        "text": "K",
+        "confidence": 0.91,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:21:17",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3dd2cb80",
+        "text": "G",
+        "confidence": 0.95,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:21:17",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3dced6dd",
+        "text": "O",
+        "confidence": 0.9,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:21:16",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3dc5d131",
+        "text": "Q",
+        "confidence": 0.97,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:21:16",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3db8bfd9",
+        "text": "Help",
+        "confidence": 0.88,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:21:15",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3db58b54",
+        "text": "Good",
+        "confidence": 0.81,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:21:15",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3db0a8a1",
+        "text": "Please",
+        "confidence": 0.93,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:21:15",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3da90033",
+        "text": "B",
+        "confidence": 0.83,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:21:14",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3a50d427",
+        "text": "Bad",
+        "confidence": 0.91,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:21",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3a4b496b",
+        "text": "K",
+        "confidence": 0.9,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:20",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3a472ab7",
+        "text": "V",
+        "confidence": 0.84,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:20",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3a4246d9",
+        "text": "Hello",
+        "confidence": 0.8,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:20",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3a3ba00d",
+        "text": "J",
+        "confidence": 0.81,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:19",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3a35e3ec",
+        "text": "Please",
+        "confidence": 0.92,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:19",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3a30ee0e",
+        "text": "Good",
+        "confidence": 0.8,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:19",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3a2cdd38",
+        "text": "Good",
+        "confidence": 0.81,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:18",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3a27b7bc",
+        "text": "Thank you",
+        "confidence": 0.95,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:18",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3a2170bf",
+        "text": "Sorry",
+        "confidence": 0.85,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:18",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3a1d146d",
+        "text": "Yes",
+        "confidence": 0.87,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:17",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3a18122a",
+        "text": "E",
+        "confidence": 0.91,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:17",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3a14021b",
+        "text": "Q",
+        "confidence": 0.92,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:17",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3a0e2c07",
+        "text": "M",
+        "confidence": 0.96,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:16",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3a0b6a73",
+        "text": "B",
+        "confidence": 0.96,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:16",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3a07f334",
+        "text": "L",
+        "confidence": 0.82,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:16",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac39ff1cd9",
+        "text": "H",
+        "confidence": 0.98,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:15",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac39fc5c3c",
+        "text": "U",
+        "confidence": 0.82,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:15",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac39f918ff",
+        "text": "C",
+        "confidence": 0.83,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:15",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac39f632aa",
+        "text": "Good",
+        "confidence": 0.81,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:15",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac39f28c68",
+        "text": "Bad",
+        "confidence": 0.8,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:15",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac39ee9053",
+        "text": "F",
+        "confidence": 0.9,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:14",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac39eb37aa",
+        "text": "Help",
+        "confidence": 0.86,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:14",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac39e6c78a",
+        "text": "P",
+        "confidence": 0.92,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:14",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac39e43a6a",
+        "text": "C",
+        "confidence": 0.96,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:20:14",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac338bad0b",
+        "text": "Yes",
+        "confidence": 0.82,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:18:32",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac3387f9d0",
+        "text": "O",
+        "confidence": 0.96,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:18:32",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac33847379",
+        "text": "C",
+        "confidence": 0.87,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:18:32",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac337f070d",
+        "text": "F",
+        "confidence": 0.95,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:18:31",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac317c8085",
+        "text": "D",
+        "confidence": 0.84,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:17:59",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac31751641",
+        "text": "Hello",
+        "confidence": 0.9,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:17:59",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac31595b9a",
+        "text": "Yes",
+        "confidence": 0.83,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:17:57",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac31469a82",
+        "text": "I",
+        "confidence": 0.95,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:17:56",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac2ef5bb8d",
+        "text": "O",
+        "confidence": 0.81,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:17:19",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac2ef29fe6",
+        "text": "B",
+        "confidence": 0.8,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:17:19",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac2dbc4945",
+        "text": "Please",
+        "confidence": 0.86,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:16:59",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac2db8da44",
+        "text": "K",
+        "confidence": 0.9,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:16:59",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac2db4bee9",
+        "text": "G",
+        "confidence": 0.81,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:16:59",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac2da6f324",
+        "text": "Bad",
+        "confidence": 0.95,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:16:58",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac2d008bb1",
+        "text": "I",
+        "confidence": 0.98,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:16:48",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac2c9c8e5c",
+        "text": "Q",
+        "confidence": 0.91,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:16:41",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac2915c29f",
+        "text": "F",
+        "confidence": 0.84,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:15:45",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68cac28f4fb05",
+        "text": "H",
+        "confidence": 0.92,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-17 16:15:43",
+        "date": "2025-09-17"
+    },
+    {
+        "id": "68c79339446ab",
+        "text": "A",
+        "confidence": 0.86,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-15 06:16:57",
+        "date": "2025-09-15"
+    },
+    {
+        "id": "68c79338b1be3",
+        "text": "Hello",
+        "confidence": 0.87,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-15 06:16:56",
+        "date": "2025-09-15"
+    },
+    {
+        "id": "68c79338a7b7d",
+        "text": "No",
+        "confidence": 0.95,
+        "gesture": "from_dataset",
+        "timestamp": "2025-09-15 06:16:56",
+        "date": "2025-09-15"
+    },
+    {
+        "id": "68ac0f0a933b1",
+        "text": "Thank you",
+        "confidence": 0.85,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-25 09:21:46",
+        "date": "2025-08-25"
+    },
+    {
+        "id": "68ac0f0a46237",
+        "text": "F",
+        "confidence": 0.98,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-25 09:21:46",
+        "date": "2025-08-25"
+    },
+    {
+        "id": "68ac0f0a06140",
+        "text": "A",
+        "confidence": 0.98,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-25 09:21:46",
+        "date": "2025-08-25"
+    },
+    {
+        "id": "68ac0f09b4bbe",
+        "text": "K",
+        "confidence": 0.9,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-25 09:21:45",
+        "date": "2025-08-25"
+    },
+    {
+        "id": "68ac0f098dd78",
+        "text": "B",
+        "confidence": 0.91,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-25 09:21:45",
+        "date": "2025-08-25"
+    },
+    {
+        "id": "68ac0f097481e",
+        "text": "H",
+        "confidence": 0.8,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-25 09:21:45",
+        "date": "2025-08-25"
+    },
+    {
+        "id": "68ac0f08b8833",
+        "text": "K",
+        "confidence": 0.94,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-25 09:21:44",
+        "date": "2025-08-25"
+    },
+    {
+        "id": "68ac0f07bc943",
+        "text": "K",
+        "confidence": 0.91,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-25 09:21:43",
+        "date": "2025-08-25"
+    },
+    {
+        "id": "68ac0f0754e10",
+        "text": "E",
+        "confidence": 0.91,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-25 09:21:43",
+        "date": "2025-08-25"
+    },
+    {
+        "id": "68ac0f06f24f9",
+        "text": "Hello",
+        "confidence": 0.9,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-25 09:21:42",
+        "date": "2025-08-25"
+    },
+    {
+        "id": "68ac0f06b4bb6",
+        "text": "Sorry",
+        "confidence": 0.85,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-25 09:21:42",
+        "date": "2025-08-25"
+    },
+    {
+        "id": "68ac0f0677f0c",
+        "text": "T",
+        "confidence": 0.88,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-25 09:21:42",
+        "date": "2025-08-25"
+    },
+    {
+        "id": "68ac0f0630de4",
+        "text": "I",
+        "confidence": 0.83,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-25 09:21:42",
+        "date": "2025-08-25"
+    },
+    {
+        "id": "68ac0f05dd80a",
+        "text": "S",
+        "confidence": 0.98,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-25 09:21:41",
+        "date": "2025-08-25"
+    },
+    {
+        "id": "68ac0f057d960",
+        "text": "F",
+        "confidence": 0.81,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-25 09:21:41",
+        "date": "2025-08-25"
+    },
+    {
+        "id": "68ac0f0536890",
+        "text": "I",
+        "confidence": 0.94,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-25 09:21:41",
+        "date": "2025-08-25"
+    },
+    {
+        "id": "68ac0f02939bf",
+        "text": "Thank you",
+        "confidence": 0.96,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-25 09:21:38",
+        "date": "2025-08-25"
+    },
+    {
+        "id": "689750c3e30a4",
+        "text": "O",
+        "confidence": 0.82,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-09 15:44:35",
+        "date": "2025-08-09"
+    },
+    {
+        "id": "689750c2ef64a",
+        "text": "Bad",
+        "confidence": 0.98,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-09 15:44:34",
+        "date": "2025-08-09"
+    },
+    {
+        "id": "689750be2d393",
+        "text": "D",
+        "confidence": 0.98,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-09 15:44:30",
+        "date": "2025-08-09"
+    },
+    {
+        "id": "689750bdec129",
+        "text": "Help",
+        "confidence": 0.86,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-09 15:44:29",
+        "date": "2025-08-09"
+    },
+    {
+        "id": "689750bdbb75e",
+        "text": "G",
+        "confidence": 0.83,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-09 15:44:29",
+        "date": "2025-08-09"
+    },
+    {
+        "id": "689750bbbd007",
+        "text": "I",
+        "confidence": 0.87,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-09 15:44:27",
+        "date": "2025-08-09"
+    },
+    {
+        "id": "689750ba6a78e",
+        "text": "L",
+        "confidence": 0.92,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-09 15:44:26",
+        "date": "2025-08-09"
+    },
+    {
+        "id": "689750ba2eeea",
+        "text": "L",
+        "confidence": 0.87,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-09 15:44:26",
+        "date": "2025-08-09"
+    },
+    {
+        "id": "689750b9d81af",
+        "text": "Good",
+        "confidence": 0.84,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-09 15:44:25",
+        "date": "2025-08-09"
+    },
+    {
+        "id": "689750b9455bf",
+        "text": "F",
+        "confidence": 0.97,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-09 15:44:25",
+        "date": "2025-08-09"
+    },
+    {
+        "id": "689750b90d385",
+        "text": "U",
+        "confidence": 0.92,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-09 15:44:25",
+        "date": "2025-08-09"
+    },
+    {
+        "id": "689750b8d5630",
+        "text": "W",
+        "confidence": 0.92,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-09 15:44:24",
+        "date": "2025-08-09"
+    },
+    {
+        "id": "689750b78f847",
+        "text": "Yes",
+        "confidence": 0.94,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-09 15:44:23",
+        "date": "2025-08-09"
+    },
+    {
+        "id": "6897508568c46",
+        "text": "No",
+        "confidence": 0.95,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-09 15:43:33",
+        "date": "2025-08-09"
+    },
+    {
+        "id": "68975085209c6",
+        "text": "V",
+        "confidence": 0.86,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-09 15:43:33",
+        "date": "2025-08-09"
+    },
+    {
+        "id": "68975084d5679",
+        "text": "D",
+        "confidence": 0.84,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-09 15:43:32",
+        "date": "2025-08-09"
+    },
+    {
+        "id": "689750844f296",
+        "text": "O",
+        "confidence": 0.92,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-09 15:43:32",
+        "date": "2025-08-09"
+    },
+    {
+        "id": "689750840d38f",
+        "text": "R",
+        "confidence": 0.95,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-09 15:43:32",
+        "date": "2025-08-09"
+    },
+    {
+        "id": "6897508388129",
+        "text": "Stop",
+        "confidence": 0.84,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-09 15:43:31",
+        "date": "2025-08-09"
+    },
+    {
+        "id": "68975083574e1",
+        "text": "Good",
+        "confidence": 0.89,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-09 15:43:31",
+        "date": "2025-08-09"
+    },
+    {
+        "id": "68975083270c5",
+        "text": "T",
+        "confidence": 0.81,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-09 15:43:31",
+        "date": "2025-08-09"
+    },
+    {
+        "id": "68975082e95bf",
+        "text": "S",
+        "confidence": 0.85,
+        "gesture": "from_dataset",
+        "timestamp": "2025-08-09 15:43:30",
+        "date": "2025-08-09"
+    }
+]
